@@ -2,7 +2,7 @@
 
 # Leo Zhang
 
-### Software Engineer · C# / .NET / Python Automation
+### Software Engineer · C# / .NET / Python
 
 London, UK  ·  [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jinluezhang@gmail.com) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/leozhang668)
 
@@ -10,7 +10,9 @@ London, UK  ·  [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-
 
 ---
 
-I spent five years editing audiobooks before I started writing Python tools to automate the manual parts of my own job. Both shipped to my team and ran in production for over a year. The deeper I went, the more I wanted to keep going — so I signed myself up for [Northcoders](https://northcoders.com/) to learn C# / .NET properly.
+I spent five years editing audiobooks. Somewhere in there I got tired of doing the same fiddly things by hand every day, so I started writing Python tools to do them for me. They worked — my team used them, and they kept running in production for over a year. That was the moment something clicked: building the tools was the part of the day I looked forward to most. So I went to [Northcoders](https://northcoders.com/) to learn C# / .NET properly and do this for real.
+
+What I enjoy hasn't changed since those first scripts: finding a problem, figuring out how to fix it, building it, and then watching someone actually use it. That last part is the bit that makes it worth it.
 
 > *Everything I touch, I understand, change, optimise.*
 
@@ -18,42 +20,42 @@ I spent five years editing audiobooks before I started writing Python tools to a
 
 ## How I work
 
-- **End-to-end** — I like understanding the whole system, finding what to fix, and shipping the fix
-- **Real-world problems first** — most of what I've built started as something irritating me in my own workflow
-- **AI as a development partner** — I use it to move fast on unfamiliar ground, not as a substitute for understanding
-- **TDD by default** at Northcoders; learning to design systems that are testable end-to-end
+- I like owning a thing end to end — understanding the whole system, not just my corner of it.
+- Most of what I've built started as something that annoyed me in my own day-to-day. Real problems first.
+- I'm genuinely excited about AI as a development partner — I think we've barely scratched the surface of what it can do, and I lean on it a lot. At the same time I care about the fundamentals underneath: I want to understand what ships, not just that it works.
+- Working on a team taught me the obvious-in-hindsight lesson: reviewing each other's code and talking things through is the foundation. Different people, different solutions — that's the point.
 
 ---
 
 ## What I'm building
 
-### Record Shop — *Full-Stack Blazor Application*
+### Record Shop — *Full-Stack Blazor App*
 
-A record shop application built end-to-end in C# / Blazor as my Northcoders bootcamp project — covering data modelling, persistence (Entity Framework Core), and component-based frontend UI.
+A small record shop, built end to end in C# and Blazor for my Northcoders project. Six reusable components sharing state through cascading parameters, talking to a five-endpoint REST API backed by EF Core. Full CRUD on both sides. Still polishing it.
 
-> *In progress — GitHub link to be added on completion.*
+> Frontend: [cs-record-shop-front-end](https://github.com/Leoreoreoreo/cs-record-shop-front-end) · Backend: [NC-Record-Shop-API-Mini-Project](https://github.com/Leoreoreoreo/NC-Record-Shop-API-Mini-Project)
+
+### VEGG.TABLE — *Local Produce Marketplace (team capstone)*
+
+Five of us built this in two and a half weeks — a peer-to-peer marketplace for local produce, on Clean Architecture. I owned the **Produce, User, and Likes** backend end to end (controllers, services, repositories, tests), did the role-based auth and password hashing, added a `/health` check, and got the API and client running together in Docker Compose. The interesting part wasn't the code — it was learning how five people's very different instincts turn into one codebase.
+
+> Team repo: [github.com/khalosmoscato/VEGG.TABLE](https://github.com/khalosmoscato/VEGG.TABLE)
 
 ### AutoEditor — *Audio Edit Automation Pipeline*
 
-A cross-platform .NET 10 pipeline that converts handwritten audio-edit marks into machine-readable cut lists. Integrates Whisper.net speech-to-text with custom alignment logic; iterated to **95.5% token match** on hour-long audio. **400+ xUnit tests**.
+This one came straight out of the audiobook job. A cross-platform .NET pipeline that turns handwritten edit marks into machine-readable cut lists using Whisper.net, tuned up to 95.5% token match on hour-long audio. Built with a lot of AI assistance — I drove the scope, the integration approach, and the testing (400+ xUnit tests), and reviewed everything that went in.
 
-> *Public repo coming soon — currently sanitising for release.*
+> *Cleaning it up for a public release.*
 
-### Heavy Processor — *Internal Audiobook Post-Processing Tool*
+### Heavy Processor & Heavy Check — *the tools that started all this*
 
-Python (Flask) tool used in production for **1+ year**, saving **2–3 hours per title** by replacing a disjointed manual process with file ingest, workflow automation, metadata handling, and delivery prep.
+The Python tools I built at Heavy Entertainment. **Heavy Processor** (Flask) handles the boring half of post-production — ingest, metadata, delivery prep — and saved 2–3 hours per title once it was in daily use. **Heavy Check** runs AWS Transcribe jobs and preps transcripts and scripts for QC. Both internal, so no public repo, but they're the reason I'm here.
 
-> *Private — internal Heavy Entertainment tool.*
-
-### Heavy Check — *Audiobook QC Workflow Tool*
-
-Python tool orchestrating AWS Transcribe jobs, transcript export, and script PDF preparation for the QC workflow.
-
-> *Private — internal Heavy Entertainment tool.*
+> *Private — internal Heavy Entertainment tools.*
 
 ---
 
-## Tech Stack
+## Tech
 
 **Languages**
 
@@ -83,27 +85,23 @@ Python tool orchestrating AWS Transcribe jobs, transcript export, and script PDF
 
 ---
 
-## Background
+## A bit of background
 
 | | |
 |---|---|
-| **Heavy Entertainment Ltd** *(Nov 2019 – Present)* | Audiobook editor / workflow automation — 600+ titles, 7,500+ hours |
-| **University College London** *(2019 – 2020)* | MSc Scientific Computing (Merit) |
-| **Northcoders** *(Mar 2026 – Present)* | C# Software Development Bootcamp |
+| **Heavy Entertainment Ltd** *(Nov 2019 – present)* | Audiobook editor → workflow automation. 600+ titles, 7,500+ hours. |
+| **Northcoders** *(Mar – Jun 2026)* | C# Software Development bootcamp. |
+| **UCL** *(2019 – 2020)* | MSc Scientific Computing (Merit). |
 
 ---
 
-## Looking for
+## What I'm after
 
-Engineering roles where the software I ship helps the people who use it.
+I'm looking for the next thing — somewhere I can keep finding problems worth solving and build software people actually use. Backend, full-stack, automation, internal tooling; open to where the interesting work is. Based in London, up for change, and keen to build something with a team.
 
-Open to **backend**, **automation**, **internal tooling**, and **product engineering**. Based in London.
-
----
+If any of that sounds like your kind of thing, say hello.
 
 <div align="center">
-
-### Let's connect
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jinluezhang@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/leozhang668)
