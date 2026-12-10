@@ -2,7 +2,7 @@
 
 # Leo Zhang
 
-### Software Engineer · C# / .NET / Python
+### Software Engineer · Workflow Automation & Internal Tools · Discovery to Live System
 
 London, UK  ·  [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jinluezhang@gmail.com) [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/leozhang668)
 
@@ -10,9 +10,9 @@ London, UK  ·  [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-
 
 ---
 
-I spent five years editing audiobooks. Somewhere in there I got tired of doing the same fiddly things by hand every day, so I started writing Python tools to do them for me. They worked — my team used them, and they kept running in production for over a year. That was the moment something clicked: building the tools was the part of the day I looked forward to most. So I went to [Northcoders](https://northcoders.com/) to learn C# / .NET properly and do this for real.
+I spent five years editing audiobooks. Somewhere in there I got tired of doing the same fiddly things by hand, so I built tools to do them, and my team still uses them every day. That is when it clicked: the part of the job I liked most was sitting with the people who have the problem and shipping the thing that fixes it.
 
-What I enjoy hasn't changed since those first scripts: finding a problem, figuring out how to fix it, building it, and then watching someone actually use it. That last part is the bit that makes it worth it.
+In 2026 I did the same for a client: a management system for a London after-school club, from the first meeting to a live system that around 70 families use. What I deliver is workflow automation and internal tools. I build with AI coding agents: they write most of the code, and I own the requirements, the architecture, the testing and what goes live.
 
 > *Everything I touch, I understand, change, optimise.*
 
@@ -28,6 +28,12 @@ What I enjoy hasn't changed since those first scripts: finding a problem, figuri
 ---
 
 ## What I'm building
+
+### After-school club management system — *client project, live*
+
+A London after-school club was running bookings, registers and invoices with spreadsheets and manual admin. I sat down with the manager and the finance lead, worked out how the club really runs, and shipped one app for the office, staff and parents: bookings, daily sign-in and sign-out, invoicing, matching bank payments to invoices, and messaging. It went live on 3 Sep 2026 and around 70 families use it. The code was written by AI coding agents under my direction, and a second developer did roughly 20-25% of the build. My part was requirements, architecture, the data-protection choices (it holds children's data, so access rules live in the database and were tested role by role), testing and every release. No AI inside the product: the club needed the invoices to be right.
+
+> *Private — client project.*
 
 ### Record Shop — *Full-Stack Blazor App*
 
@@ -49,7 +55,7 @@ This one came straight out of the audiobook job. A cross-platform .NET pipeline 
 
 ### Heavy Processor & Heavy Check — *the tools that started all this*
 
-The Python tools I built at Heavy Entertainment. **Heavy Processor** (Flask) handles the boring half of post-production — ingest, metadata, delivery prep — and saved 2–3 hours per title once it was in daily use. **Heavy Check** runs AWS Transcribe jobs and preps transcripts and scripts for QC. Both internal, so no public repo, but they're the reason I'm here.
+The Python tools I built at Heavy Entertainment. **Heavy Processor** (Flask) handles the boring half of post-production — ingest, metadata, delivery prep — and saved 2–3 hours per title once it was in daily use. **HeavyCheck** started as a script that ran cloud transcription jobs and prepared transcripts for QC. It is now a web tool my team uses daily: it turns master audio into text with Whisper, lines it up with the script word by word, and shows every difference on the real page with the audio one click away. Before switching engines I compared both on one full book: about 4.5 times fewer wrong differences for a reviewer to dismiss. The rule I hold it to is simple: never hide a possible real error to make the result look cleaner. Built with AI coding agents under my direction; I set the QC rules and check what it reports. Both internal, so no public repo, but they're the reason I'm here.
 
 > *Private — internal Heavy Entertainment tools.*
 
